@@ -1,4 +1,4 @@
-how to deploy a serverless web application on AWS, various AWS services.
+how to deploy a serverless web application on AWS, various AWS services..
 
 Architechure :
 
